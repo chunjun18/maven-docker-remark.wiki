@@ -1,0 +1,11 @@
+1.docker安装  for windows
+
+2.maven+docker 实现
+
+3.maven + dockerfile实现
+
+4.maven  failsafe +flyway实现   - 内存数据库
+
+5.maven failsafe/docker/flayway  Mysql实现
+
+6.fabric8 +docker 实现mysql集成测试
